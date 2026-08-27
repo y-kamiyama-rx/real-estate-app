@@ -1,0 +1,145 @@
+.properties-page {
+  flex: 1;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.properties-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.properties-user {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.logout-button {
+  flex-shrink: 0;
+  padding: 8px 16px;
+  font-size: 14px;
+  color: var(--text-h);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.loading-message,
+.empty-message {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+}
+
+.properties-error {
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  font-size: 14px;
+  color: #b91c1c;
+  background: rgba(185, 28, 28, 0.1);
+  border-radius: 6px;
+}
+
+.new-property-button {
+  margin-bottom: 24px;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #fff;
+  background: var(--accent);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.new-property-button:hover {
+  opacity: 0.9;
+}
+
+.property-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.property-card {
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+}
+
+.property-name {
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.property-rent {
+  margin: 0 0 4px;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.property-area {
+  margin: 0 0 4px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.property-layout {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.property-card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.property-edit-button,
+.property-delete-button {
+  padding: 6px 12px;
+  font-size: 14px;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.property-edit-button {
+  color: var(--text-h);
+}
+
+.property-edit-button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.property-delete-button {
+  color: var(--text);
+}
+
+.property-delete-button:hover {
+  color: #fff;
+  background: #e5484d;
+  border-color: #e5484d;
+}
